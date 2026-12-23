@@ -227,6 +227,18 @@
   }
 ]
   </script>
+  <style>
+    #features.compact-areas { padding: 35px 0; }
+    #features.compact-areas .section-title { padding-bottom: 15px; }
+    .mahalle-list { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+    .mahalle-chip {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 4px 10px; font-size: 12.5px; line-height: 1.3;
+      color: #444; background: #fff; border: 1px solid #e5e7eb;
+      border-radius: 20px; white-space: nowrap;
+    }
+    .mahalle-chip i { color: #e43c5c; font-size: 12px; line-height: 1; }
+  </style>
 </head>
 
 <body>
@@ -402,104 +414,29 @@
     </section><!-- End Services Section -->
 
     <!-- ======= Hizmet Verilen Mahalleler ======= -->
-    <section id="features" class="features">
+    <section id="features" class="features compact-areas">
       <div class="container">
         <div class="section-title">
           <h2>Hizmet Bölgelerimiz</h2>
           <h3>Sultanbeyli&#x27;de Hizmet Verdiğimiz <span>Tüm Mahalleler</span></h3>
         </div>
 
-        <div class="row">
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Abdurrahmangazi Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Adil Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Ahmet Yesevi Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Akşemsettin Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Battalgazi Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Fatih Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Hamidiye Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Hasanpaşa Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Mecidiye Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Mehmet Akif Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Mimar Sinan Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Necip Fazıl Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Orhangazi Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Turgut Reis Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Yavuz Selim Mahallesi</h3>
-            </div>
-          </div>
+        <div class="mahalle-list">
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Abdurrahmangazi Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Adil Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Ahmet Yesevi Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Akşemsettin Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Battalgazi Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Fatih Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Hamidiye Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Hasanpaşa Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Mecidiye Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Mehmet Akif Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Mimar Sinan Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Necip Fazıl Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Orhangazi Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Turgut Reis Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Yavuz Selim Mahallesi</span>
         </div>
       </div>
     </section><!-- End Neighborhoods Section -->

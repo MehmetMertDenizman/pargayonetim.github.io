@@ -227,6 +227,18 @@
   }
 ]
   </script>
+  <style>
+    #features.compact-areas { padding: 35px 0; }
+    #features.compact-areas .section-title { padding-bottom: 15px; }
+    .mahalle-list { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+    .mahalle-chip {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 4px 10px; font-size: 12.5px; line-height: 1.3;
+      color: #444; background: #fff; border: 1px solid #e5e7eb;
+      border-radius: 20px; white-space: nowrap;
+    }
+    .mahalle-chip i { color: #e43c5c; font-size: 12px; line-height: 1; }
+  </style>
 </head>
 
 <body>
@@ -402,104 +414,29 @@
     </section><!-- End Services Section -->
 
     <!-- ======= Hizmet Verilen Mahalleler ======= -->
-    <section id="features" class="features">
+    <section id="features" class="features compact-areas">
       <div class="container">
         <div class="section-title">
           <h2>Hizmet Bölgelerimiz</h2>
           <h3>Sultangazi&#x27;de Hizmet Verdiğimiz <span>Tüm Mahalleler</span></h3>
         </div>
 
-        <div class="row">
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>50. Yıl Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>75. Yıl Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Cebeci Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Cumhuriyet Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Esentepe Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Eski Habipler Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Gazi Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Habibler Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>İsmetpaşa Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Malkoçoğlu Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Sultançiftliği Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Uğur Mumcu Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Yayla Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Yunus Emre Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Zübeyde Hanım Mahallesi</h3>
-            </div>
-          </div>
+        <div class="mahalle-list">
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>50. Yıl Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>75. Yıl Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Cebeci Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Cumhuriyet Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Esentepe Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Eski Habipler Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Gazi Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Habibler Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>İsmetpaşa Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Malkoçoğlu Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Sultançiftliği Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Uğur Mumcu Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Yayla Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Yunus Emre Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Zübeyde Hanım Mahallesi</span>
         </div>
       </div>
     </section><!-- End Neighborhoods Section -->

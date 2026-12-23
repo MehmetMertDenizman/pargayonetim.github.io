@@ -211,6 +211,18 @@
   }
 ]
   </script>
+  <style>
+    #features.compact-areas { padding: 35px 0; }
+    #features.compact-areas .section-title { padding-bottom: 15px; }
+    .mahalle-list { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+    .mahalle-chip {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 4px 10px; font-size: 12.5px; line-height: 1.3;
+      color: #444; background: #fff; border: 1px solid #e5e7eb;
+      border-radius: 20px; white-space: nowrap;
+    }
+    .mahalle-chip i { color: #e43c5c; font-size: 12px; line-height: 1; }
+  </style>
 </head>
 
 <body>
@@ -386,80 +398,25 @@
     </section><!-- End Services Section -->
 
     <!-- ======= Hizmet Verilen Mahalleler ======= -->
-    <section id="features" class="features">
+    <section id="features" class="features compact-areas">
       <div class="container">
         <div class="section-title">
           <h2>Hizmet Bölgelerimiz</h2>
           <h3>Başakşehir&#x27;de Hizmet Verdiğimiz <span>Tüm Mahalleler</span></h3>
         </div>
 
-        <div class="row">
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Altınşehir Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Bahçeşehir 1. Kısım Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Bahçeşehir 2. Kısım Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Başak Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Başakşehir Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Güvercintepe Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>İkitelli OSB</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Kayabaşı Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Şahintepe Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Şamlar Mahallesi</h3>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-6 mb-3">
-            <div class="icon-box">
-              <i class="ri-map-pin-line" style="color: #e43c5c;"></i>
-              <h3>Ziya Gökalp Mahallesi</h3>
-            </div>
-          </div>
+        <div class="mahalle-list">
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Altınşehir Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Bahçeşehir 1. Kısım Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Bahçeşehir 2. Kısım Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Başak Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Başakşehir Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Güvercintepe Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>İkitelli OSB</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Kayabaşı Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Şahintepe Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Şamlar Mahallesi</span>
+          <span class="mahalle-chip"><i class="ri-map-pin-line"></i>Ziya Gökalp Mahallesi</span>
         </div>
       </div>
     </section><!-- End Neighborhoods Section -->
